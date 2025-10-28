@@ -1,0 +1,20 @@
+{
+    "name": "mekem/portfolio",
+    "description": "Portfolio de Dexter Mekemlong",
+    "version": "1.0.0",
+    "autoload": {
+        "psr-4": {
+            "Mekem\\Portfolio\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "rolanddexter1",
+            "email": "mekemlongdexter003@gmail.com"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "^7.0",
+        "vlucas/phpdotenv": "^5.6"
+    }
+}
